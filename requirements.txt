@@ -3,4 +3,4 @@ chevron~=0.14.0
 # Testing
 pytest~=8.4.2
 pytest-cov~=7.0.0
-ruff~=0.14.0
+ruff~=0.17.6
